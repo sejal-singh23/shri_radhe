@@ -1,0 +1,572 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shri Radhe Event Planner | Lucknow</title>
+
+    <meta name="description" content="Shri Radhe Event Planner in Lucknow provides premium wedding decoration, tent arrangements, catering, lighting and event services.">
+
+    <style>
+
+        /* General Styling */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #fffaf5;
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        h1 {
+            color: #8b1e3f;
+            text-align: center;
+        }
+
+        h2 {
+            color: #8b1e3f;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        section {
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+
+        /* Navigation Menu */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+            background-color: #8b1e3f;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+
+
+        /* Premium Homepage Banner */
+
+        .hero {
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.55),
+                rgba(0, 0, 0, 0.55)
+            ),
+            url("images/tent-decoration.jfif");
+
+            background-size: cover;
+            background-position: center;
+
+            min-height: 450px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            color: white;
+
+            padding: 40px 20px;
+            border-radius: 15px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 42px;
+        }
+
+        .hero p {
+            color: white;
+            font-size: 19px;
+        }
+
+        .hero a {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .hero a:hover {
+            background-color: #128C7E;
+        }
+
+
+        /* Services Cards */
+
+        .services-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 0;
+        }
+
+        .services-list li {
+            list-style: none;
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #e5c9c9;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+            font-weight: bold;
+        }
+
+
+        /* Photo Gallery */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+
+        /* About Us Section */
+
+        .about-section {
+            background-color: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .about-section p {
+            text-align: center;
+            max-width: 800px;
+            margin: 15px auto;
+        }
+
+
+        /* Why Choose Us */
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .feature-card {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid #e5c9c9;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+        }
+
+        .feature-card h3 {
+            color: #8b1e3f;
+        }
+
+
+        /* Contact Section */
+
+        .contact-section {
+            text-align: center;
+            background-color: white;
+            padding: 35px;
+            border-radius: 15px;
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #128C7E;
+        }
+
+
+        /* Footer */
+
+        footer {
+            background-color: #8b1e3f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+
+        /* Mobile Responsive Design */
+
+        @media (max-width: 600px) {
+
+            body {
+                margin: 12px;
+            }
+
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 19px;
+                text-align: center;
+            }
+
+            .hero {
+                min-height: 350px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .services-list {
+                flex-direction: column;
+            }
+
+            .services-list li {
+                width: 100%;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: 240px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .about-section,
+            .contact-section {
+                padding: 22px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Navigation Menu -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Shri Radhe Event Planner
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Premium Homepage Banner -->
+
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Make Your Celebrations Unforgettable</h1>
+
+            <p>
+                Shri Radhe Event Planner brings beautiful
+                wedding decorations, premium tents and
+                unforgettable event experiences in Lucknow.
+            </p>
+
+            <a class="whatsapp-button"
+               href="https://wa.me/919651673245?text=Hello%2C%20I%20want%20to%20enquire%20about%20your%20services"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Enquire on WhatsApp
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- Our Services -->
+
+        <section id="services">
+
+            <h2>Our Services</h2>
+
+            <ul class="services-list">
+
+                <li>Wedding Decoration</li>
+
+                <li>Tent and Furniture</li>
+
+                <li>Lighting and Sound</li>
+
+                <li>Catering Services</li>
+
+                <li>Birthday Parties</li>
+
+                <li>Corporate Events</li>
+
+                <li>Stage and Mandap Decoration</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Our Decorations -->
+
+        <section id="gallery">
+
+            <h2>Our Decorations</h2>
+
+            <div class="gallery">
+
+                <img src="images/images.jfif"
+                     alt="Wedding decoration">
+
+                <img src="images/tent-decoration.jfif"
+                     alt="Beautiful tent decoration">
+
+            </div>
+
+        </section>
+
+
+        <!-- About Us -->
+
+        <section id="about" class="about-section">
+
+            <h2>About Shri Radhe Event Planner</h2>
+
+            <p>
+                Welcome to Shri Radhe Event Planner, your trusted
+                event decoration and tent service provider in Lucknow.
+            </p>
+
+            <p>
+                We specialize in wedding decorations, beautiful mandaps,
+                elegant stage setups, lighting, sound, catering and
+                complete event arrangements.
+            </p>
+
+            <p>
+                Our aim is to make every celebration beautiful,
+                memorable and special for our customers.
+            </p>
+            
+
+
+        </section>
+
+
+        <!-- Why Choose Us -->
+
+        <section id="why-us">
+
+            <h2>Why Choose Shri Radhe Event Planner?</h2>
+
+            <div class="features">
+
+                <div class="feature-card">
+
+                    <h3>Beautiful Decorations</h3>
+
+                    <p>
+                        Attractive decoration arrangements
+                        for your special occasions.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Multiple Services</h3>
+
+                    <p>
+                        Tent, furniture, catering, lighting
+                        and event decoration services.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Special Occasions</h3>
+
+                    <p>
+                        Wedding, birthday, corporate and
+                        family celebrations.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Customer Support</h3>
+
+                    <p>
+                        Contact us directly on WhatsApp
+                        for your event enquiries or call at 9651673245.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+
+        <section id="contact" class="contact-section">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Planning a wedding, birthday party or special event?
+                Get in touch with Shri Radhe Tent House in Lucknow.
+            </p>
+
+            <a class="whatsapp-button"
+               href="https://wa.me/919651673245?text=Hello%2C%20I%20want%20to%20enquire%20about%20your%20services"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Enquire on WhatsApp
+
+                
+
+            </a>
+            <p>Managed By : Krishna Pal Singh (KP Singh)</p>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Website Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Shri Radhe Tent House.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
